@@ -1,6 +1,7 @@
 Welcome to the introsde_2017_assignment_final_model wiki!
 
 This project contains 3 separate apps:
+
     App1: Manages the Parks
 
     App2: Manages the mountain sheds
